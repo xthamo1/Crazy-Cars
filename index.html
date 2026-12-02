@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اللعبة</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { background:#000; color:#fff; font-family:"Segoe UI",Tahoma,system-ui,sans-serif; }
+
+  #home { position:fixed; inset:0; display:flex; align-items:flex-end; justify-content:center;
+          padding:24px 24px calc(32px + env(safe-area-inset-bottom, 0px)); }
+  #startBtn { width:100%; max-width:520px; padding:20px 16px; border:0; border-radius:14px;
+              background:#00c853; color:#fff; font-size:1.4rem; font-weight:700; cursor:pointer;
+              opacity:1; font-family:inherit; }
+  #startBtn:active { transform:scale(.98); }
+  #startBtn:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+
+  #dev { position:fixed; inset:0; display:none; align-items:center; justify-content:center;
+         text-align:center; padding:24px; color:#fff; }
+  #dev .box { max-width:420px; }
+  #dev h1 { font-size:1.6rem; margin-bottom:22px; font-weight:700; }
+  #dev ul { list-style:none; margin-bottom:24px; }
+  #dev li { font-size:1.4rem; margin:10px 0; }
+  #dev li::before { content:"• "; }
+  #dev p { font-size:1.5rem; }
+</style>
+</head>
+<body>
+
+<div id="home">
+  <button id="startBtn">بدأ اللعبة</button>
+</div>
+
+<div id="dev">
+  <div class="box">
+    <h1>اللعبة قيد التطوير على يد</h1>
+    <ul>
+      <li>1𝑋𝐵𝐴𝑆𝐿𝐴</li>
+      <li>𝐻𝐴𝑀𝑂</li>
+      <li>𝐻𝐸𝑁𝐴𝑊𝑌</li>
+    </ul>
+    <p>انتظرونا 😍😍☝🏻🔥</p>
+  </div>
+</div>
+
+<script>
+  document.getElementById('startBtn').addEventListener('click', function () {
+    document.getElementById('home').style.display = 'none';
+    document.getElementById('dev').style.display = 'flex';
+  });
+</script>
+</body>
+</html>
